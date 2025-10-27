@@ -31,7 +31,7 @@ export const useSequenceById = (id: string) => {
     queryKey: ["sequence", id],
     queryFn: () => fetchSequenceById(id),
     enabled: !!id, 
-    staleTime: 30000,
+    staleTime: 30,
     refetchOnWindowFocus: false,
   });
 };
