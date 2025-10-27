@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 270 100% 70%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 270 100% 70%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.ag-theme-alpine-dark {
+  --ag-background-color: #0a0a0f;
+  --ag-header-background-color: #0a0a0f;
+  --ag-odd-row-background-color: #0a0a0f;
+  --ag-row-hover-color: #18181b;
+  --ag-border-color: transparent;
+  --ag-header-foreground-color: #71717a;
+  --ag-foreground-color: #e4e4e7;
+  --ag-secondary-foreground-color: #a1a1aa;
+  --ag-row-border-color: #27272a;
+}
+
+.ag-theme-alpine-dark .ag-header {
+  border-bottom: 1px solid #27272a;
+  font-family: inherit;
+}
+
+.ag-theme-alpine-dark .ag-header-cell {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+
+.ag-theme-alpine-dark .ag-cell {
+  border: none !important;
+  padding-left: 16px;
+  padding-right: 16px;
+  line-height: 48px;
+}
+
+.ag-theme-alpine-dark .ag-row {
+  border-bottom: 1px solid #18181b;
+  background-color: #0a0a0f;
+}
+
+.ag-theme-alpine-dark .ag-row:hover {
+  background-color: #18181b;
+}
+
+.ag-theme-alpine-dark .ag-header-cell-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.ag-theme-alpine-dark .ag-icon {
+  display: none;
+}
+
+.ag-theme-alpine-dark .ag-header-cell-resize {
+  display: none;
+}
+
+.ag-theme-alpine-dark .ag-paging-panel {
+  border-top: 1px solid #27272a;
+  background-color: #0a0a0f;
+  padding: 12px 24px;
+  height: auto;
+}
+
+.ag-theme-alpine-dark .ag-paging-page-summary-panel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ag-theme-alpine-dark .ag-paging-row-summary-panel {
+  color: #71717a;
+  font-size: 0.875rem;
+}
+
+.ag-theme-alpine-dark .ag-paging-button {
+  background-color: transparent;
+  border: 1px solid #27272a;
+  color: #a1a1aa;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.ag-theme-alpine-dark .ag-paging-button:hover:not(.ag-disabled) {
+  background-color: #18181b;
+  border-color: #3f3f46;
+  color: #e4e4e7;
+}
+
+.ag-theme-alpine-dark .ag-paging-button.ag-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.ag-theme-alpine-dark .ag-paging-page-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a1a1aa;
+  font-size: 0.875rem;
+}
+
+.ag-theme-alpine-dark select.ag-paging-page-size-selector {
+  background-color: #18181b;
+  border: 1px solid #27272a;
+  color: #e4e4e7;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.ag-theme-alpine-dark select.ag-paging-page-size-selector:focus {
+  outline: none;
+  border-color: #a855f7;
+}
+
+.ag-theme-alpine-dark .ag-cell {
+  border: none !important;
+  padding-left: 16px;
+  padding-right: 16px;
+  line-height: 48px;
+}
+
+.ag-theme-alpine-dark .ag-row {
+  border-bottom: 1px solid #18181b;
+  background-color: #0a0a0f;
+}
+
+.ag-theme-alpine-dark .ag-row:hover {
+  background-color: #18181b;
+}
+
+.ag-theme-alpine-dark .ag-header-cell-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.ag-theme-alpine-dark .ag-icon {
+  display: none;
+}
+
+.ag-theme-alpine-dark .ag-header-cell-resize {
+  display: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
